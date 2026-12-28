@@ -714,7 +714,7 @@ autônomos e independentes, especializados no setor imobiliário, mais precisame
 <div class="et_pb_row et_pb_row_0_tb_footer">
 <div class="et_pb_column et_pb_column_4_4 et_pb_column_0_tb_footer  et_pb_css_mix_blend_mode_passthrough et-last-child">
 <div class="et_pb_module et_pb_text et_pb_text_0_tb_footer  et_pb_text_align_left et_pb_bg_layout_light">
-<div class="et_pb_text_inner"><p style="text-align: center;">Copyright © 2025 Grupo Angelina. Todos os direitos reservados.</p></div>
+<div class="et_pb_text_inner"><p style="text-align: center;">Copyright © <span id="ano">2026</span> Grupo Angelina. Todos os direitos reservados.</p></div>
 </div>
 </div>
 </div>
@@ -734,6 +734,8 @@ autônomos e independentes, especializados no setor imobiliário, mais precisame
 var d=document,c=d.getElementById('main-header'),t=d.querySelector('.et_pb_scroll_top'),b=d.querySelector('.mobile_menu_bar'),m=d.getElementById('mobile_menu');
 // cabecalho que encolhe e botao de voltar ao topo
 function rola(){c.classList.toggle('et-fixed-header',scrollY>1);t.classList.toggle('ver',scrollY>800)}
+// ano do rodape sempre atual
+d.getElementById('ano').textContent=new Date().getFullYear();
 addEventListener('scroll',rola,{passive:true});rola();
 // menu do celular
 function menu(a){m.classList.toggle('aberto',a);b.setAttribute('aria-expanded',a);b.setAttribute('aria-label',a?'Fechar menu':'Abrir menu')}
